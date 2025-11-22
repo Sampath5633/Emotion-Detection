@@ -1,0 +1,8 @@
+flask
+joblib
+numpy
+pandas
+opencv-python
+deepface
+tensorflow>=2.9  # DeepFace backend
+scikit-learn

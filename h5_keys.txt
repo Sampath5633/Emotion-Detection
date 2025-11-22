@@ -1,0 +1,7 @@
+Top-level keys:
+[
+  "model_weights",
+  "optimizer_weights"
+]
+
+model_weights : <class 'h5py._hl.group.Group'>

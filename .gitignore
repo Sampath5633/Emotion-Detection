@@ -1,0 +1,10 @@
+tfenv/
+venv/
+env/
+__pycache__/
+*.zip
+*.pyd
+*.dll
+*.so
+*.pyc
+*.ipynb
